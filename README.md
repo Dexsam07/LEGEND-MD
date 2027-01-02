@@ -290,3 +290,12 @@ DEX SHYAM TECH – Making Automation Legendary.
 </p>
 
 <div align="center"><b>© 2026 DEX SHYAM TECH</b> · Developed by <b>Dex Shyam Chaudhari</b></div>
+
+---
+
+## 🔐 Security / Environment Note
+
+- Telegram bot token code me nahi hai — hosting panel me `TELEGRAM_BOT_TOKEN` env var set karo.
+- `OWNER_NUMBER` env var se owner set hota hai; DM me admin/owner commands sirf owner ke liye hain.
+- `.env` kabhi commit mat karo — setup ke liye `.env.example` dekho.
+

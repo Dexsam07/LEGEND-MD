@@ -1,0 +1,19 @@
+# Credentials & secrets — kabhi commit mat karo
+.env
+.env.local
+.env.*
+!.env.example
+
+# Session files
+auth_info/
+session/
+*.session
+
+# Node dependencies
+node_modules/
+npm-debug.log
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
